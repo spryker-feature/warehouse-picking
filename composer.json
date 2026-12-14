@@ -12,7 +12,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "202610.x-dev"
+            "dev-master": "202612.x-dev"
         }
     },
     "suggest": {
